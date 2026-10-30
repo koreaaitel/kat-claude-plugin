@@ -1,5 +1,7 @@
 # KAT for Claude
 
+![KAT](assets/icon.png)
+
 KAT connects Claude to telecommunications infrastructure for AI, provided by 한국AI통신 (TeamLearners Inc.). This plugin bundles a workflow skill and the existing remote KAT MCP connector. It can help inspect account phone numbers, call records, authoritative metered usage, and voice agents, and prepare explicitly authorized telephone tasks.
 
 ## Connect
