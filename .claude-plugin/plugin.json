@@ -1,10 +1,10 @@
 {
-  "name": "kat",
+  "name": "kat-telecom",
   "displayName": "KAT",
   "version": "1.0.0",
   "description": "Use KAT telecommunications infrastructure to inspect phone numbers, metered usage and AI voice agents, and carry out explicitly authorized phone tasks.",
   "author": {
-    "name": "한국AI통신",
+    "name": "TeamLearners Inc.",
     "url": "https://koreaaitel.com"
   },
   "homepage": "https://koreaaitel.com",
