@@ -2,7 +2,7 @@
   "mcpServers": {
     "kat": {
       "type": "http",
-      "url": "https://api.claw-ops.com/mcp"
+      "url": "https://api.koreaaitel.com/mcp"
     }
   }
 }
