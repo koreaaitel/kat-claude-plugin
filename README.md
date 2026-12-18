@@ -20,7 +20,7 @@ A sample panel uses synthetic data and is not evidence of a completed live call.
 
 ## Data and privacy
 
-The remote connector accesses only the authenticated KAT workspace, subject to OAuth scopes. Requests may include telephone numbers, call task context, call records, transcripts and agent settings, depending on the tools used. The skill itself has no separate storage or analytics service. Never put passwords, tokens or customer call data into this repository.
+The plugin sends requests only to KAT's own MCP server at `https://api.koreaaitel.com/mcp`, operated by 한국AI통신 (TeamLearners Inc.), and sign-in goes through `https://auth.koreaaitel.com`. No data is sent to any other host. The remote connector accesses only the authenticated KAT workspace, subject to OAuth scopes. Requests may include telephone numbers, call task context, call records, transcripts and agent settings, depending on the tools used. The skill itself has no separate storage or analytics service. Never put passwords, tokens or customer call data into this repository.
 
 - Service and support: https://koreaaitel.com/
 - Privacy: https://koreaaitel.com/privacy
