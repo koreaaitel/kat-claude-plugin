@@ -1,6 +1,6 @@
 {
   "name": "kat-telecom",
-  "displayName": "한국AI통신 (KAT)",
+  "displayName": "한국AI통신",
   "version": "1.0.4",
   "description": "Use KAT telecommunications infrastructure to inspect phone numbers, metered usage and AI voice agents, and carry out explicitly authorized phone tasks. Calls open by telling the other person that an AI is calling for the user and that the call may be recorded.",
   "author": {
